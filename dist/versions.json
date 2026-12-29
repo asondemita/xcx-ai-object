@@ -1,0 +1,11 @@
+{
+  "extensionId": "aiObject",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "buildDate": "2026-12-29T11:13:13.315Z",
+      "module": "0.1.0/aiObject.mjs"
+    }
+  ],
+  "latest": "0.1.0"
+}
