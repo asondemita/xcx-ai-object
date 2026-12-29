@@ -1,9 +1,9 @@
-# AIカメラ 物
+# AIカメラ（物）
 
 カメラにうつった犬・猫・コップなどの **物** を見つけられる [Xcratch](https://xcratch.github.io/) の拡張機能です。
 Google の [MediaPipe](https://ai.google.dev/edge/mediapipe/solutions/guide) を使って、80 種類の物がうつったことに気づいたり、その場所や大きさをステージの座標で調べたりできます。
 
-顔と体の動きを調べたいときは、別の拡張機能「[AIカメラ 顔](https://asondemita.github.io/xcx-ai-face/)」「[AIカメラ 体](https://asondemita.github.io/xcx-ai-body/)」を使ってください。
+顔と体の動きを調べたいときは、別の拡張機能「[AIカメラ（顔）](https://asondemita.github.io/xcx-ai-face/)」「[AIカメラ（体）](https://asondemita.github.io/xcx-ai-body/)」を使ってください。
 
 ## 使い方（Xcratch への入れ方）
 
@@ -16,7 +16,7 @@ Google の [MediaPipe](https://ai.google.dev/edge/mediapipe/solutions/guide) を
    https://asondemita.github.io/xcx-ai-object/dist/aiObject.mjs
    ```
 
-5. 「OK」を押すと、「AIカメラ 物」のブロックが使えるようになります
+5. 「OK」を押すと、「AIカメラ（物）」のブロックが使えるようになります
 
 カメラを使うので、ブラウザが「カメラの使用を許可しますか？」と聞いてきたら「許可」を選んでください。
 

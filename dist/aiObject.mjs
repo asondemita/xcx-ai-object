@@ -7,19 +7,19 @@ var en$2 = {
 	"aiObject.entry.description": "Find 80 kinds of things such as dogs, cats and cups with the camera. Uses MediaPipe."
 };
 var ja$2 = {
-	"aiObject.entry.name": "AIカメラ 物",
+	"aiObject.entry.name": "AIカメラ（物）",
 	"aiObject.entry.description": "カメラで犬・猫・コップなど 80 種類の物を見つけます。MediaPipe を使っています。"
 };
 var translations$1 = {
 	en: en$2,
 	ja: ja$2,
 	"ja-Hira": {
-	"aiObject.entry.name": "AIカメラ もの",
+	"aiObject.entry.name": "AIカメラ（もの）",
 	"aiObject.entry.description": "カメラで いぬ・ねこ・コップなど 80 しゅるいの ものをみつけます。MediaPipe をつかっています。"
 }
 };
 
-var version$1 = "0.1.2";
+var version$1 = "0.1.3";
 
 /**
  * This is an extension for Xcratch.
@@ -40,7 +40,7 @@ var entry = {
   get name() {
     return formatMessage$1({
       id: 'aiObject.entry.name',
-      defaultMessage: 'AIカメラ 物',
+      defaultMessage: 'AIカメラ（物）',
       description: 'name of the extension'
     });
   },
@@ -1296,7 +1296,7 @@ var en = {
 	"aiObject.object.bench": "bench"
 };
 var ja = {
-	"aiObject.name": "AIカメラ 物",
+	"aiObject.name": "AIカメラ（物）",
 	"aiObject.videoToggle": "ビデオを [VIDEO_STATE] にする",
 	"aiObject.setVideoTransparency": "ビデオの透明度を [TRANSPARENCY] にする",
 	"aiObject.startDetection": "物の検出を始める",
@@ -1399,7 +1399,7 @@ var translations = {
 	en: en,
 	ja: ja,
 	"ja-Hira": {
-	"aiObject.name": "AIカメラ もの",
+	"aiObject.name": "AIカメラ（もの）",
 	"aiObject.videoToggle": "ビデオを [VIDEO_STATE] にする",
 	"aiObject.setVideoTransparency": "ビデオのとうめいどを [TRANSPARENCY] にする",
 	"aiObject.startDetection": "ものをみつけはじめる",
@@ -2313,7 +2313,7 @@ var ExtensionBlocks = /*#__PURE__*/function () {
     get: function get() {
       return formatMessage({
         id: 'aiObject.name',
-        default: 'AIカメラ 物',
+        default: 'AIカメラ（物）',
         description: 'name of the extension'
       });
     }
