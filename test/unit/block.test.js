@@ -127,12 +127,12 @@ describe("blockClass", () => {
     });
 
     test("the extension is named for what it does, in every language", () => {
-        expect(blockClass.EXTENSION_NAME).toBe("AIカメラ 物");
-        expect(translations.ja["aiObject.name"]).toBe("AIカメラ 物");
-        expect(translations["ja-Hira"]["aiObject.name"]).toBe("AIカメラ もの");
+        expect(blockClass.EXTENSION_NAME).toBe("AIカメラ（物）");
+        expect(translations.ja["aiObject.name"]).toBe("AIカメラ（物）");
+        expect(translations["ja-Hira"]["aiObject.name"]).toBe("AIカメラ（もの）");
         expect(translations.en["aiObject.name"]).toBe("AI Camera Object");
-        expect(entryTranslations.ja["aiObject.entry.name"]).toBe("AIカメラ 物");
-        expect(entryTranslations["ja-Hira"]["aiObject.entry.name"]).toBe("AIカメラ もの");
+        expect(entryTranslations.ja["aiObject.entry.name"]).toBe("AIカメラ（物）");
+        expect(entryTranslations["ja-Hira"]["aiObject.entry.name"]).toBe("AIカメラ（もの）");
         expect(entryTranslations.en["aiObject.entry.name"]).toBe("AI Camera Object");
         LOCALES.forEach(locale => {
             expect(entryTranslations[locale]["aiObject.entry.description"]).toMatch(/80/);

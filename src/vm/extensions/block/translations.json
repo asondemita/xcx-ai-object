@@ -100,7 +100,7 @@
     "aiObject.object.bench": "bench"
   },
   "ja": {
-    "aiObject.name": "AIカメラ 物",
+    "aiObject.name": "AIカメラ（物）",
     "aiObject.videoToggle": "ビデオを [VIDEO_STATE] にする",
     "aiObject.setVideoTransparency": "ビデオの透明度を [TRANSPARENCY] にする",
     "aiObject.startDetection": "物の検出を始める",
@@ -200,7 +200,7 @@
     "aiObject.object.bench": "ベンチ"
   },
   "ja-Hira": {
-    "aiObject.name": "AIカメラ もの",
+    "aiObject.name": "AIカメラ（もの）",
     "aiObject.videoToggle": "ビデオを [VIDEO_STATE] にする",
     "aiObject.setVideoTransparency": "ビデオのとうめいどを [TRANSPARENCY] にする",
     "aiObject.startDetection": "ものをみつけはじめる",

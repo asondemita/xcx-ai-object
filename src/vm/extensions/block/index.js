@@ -149,7 +149,7 @@ class ExtensionBlocks {
     static get EXTENSION_NAME () {
         return formatMessage({
             id: 'aiObject.name',
-            default: 'AIカメラ 物',
+            default: 'AIカメラ（物）',
             description: 'name of the extension'
         });
     }

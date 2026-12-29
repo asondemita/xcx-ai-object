@@ -4,11 +4,11 @@
     "aiObject.entry.description": "Find 80 kinds of things such as dogs, cats and cups with the camera. Uses MediaPipe."
   },
   "ja": {
-    "aiObject.entry.name": "AIカメラ 物",
+    "aiObject.entry.name": "AIカメラ（物）",
     "aiObject.entry.description": "カメラで犬・猫・コップなど 80 種類の物を見つけます。MediaPipe を使っています。"
   },
   "ja-Hira": {
-    "aiObject.entry.name": "AIカメラ もの",
+    "aiObject.entry.name": "AIカメラ（もの）",
     "aiObject.entry.description": "カメラで いぬ・ねこ・コップなど 80 しゅるいの ものをみつけます。MediaPipe をつかっています。"
   }
 }
