@@ -74,6 +74,8 @@ Google の [MediaPipe](https://ai.google.dev/edge/mediapipe/solutions/guide) を
 - [このサンプルを Xcratch で開く](https://xcratch.github.io/editor/#https://asondemita.github.io/xcx-ai-object/projects/object-tracking.sb3)（拡張機能も一緒に読みこまれます。🏁 を押して、カメラを許可してください）
 - ファイルは [projects/object-tracking.sb3](projects/object-tracking.sb3) です。
 
+<iframe src="https://xcratch.github.io/editor/player#https://asondemita.github.io/xcx-ai-object/projects/object-tracking.sb3" width="540px" height="460px" allow="camera"></iframe>
+
 「人」を「コップ」や「本」に変えて、カメラの前でコップや本を動かしてみましょう。「検出したわくを [隠す]」を足すと、星だけが動いて見えます。
 
 ## 開発者向け
