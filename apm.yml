@@ -1,0 +1,9 @@
+name: xcx-ai-object
+version: 1.0.0
+description: APM project for xcx-ai-object
+dependencies:
+  apm:
+  - xcratch/xcratch-skills
+  mcp: []
+includes: auto
+scripts: {}
