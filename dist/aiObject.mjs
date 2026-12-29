@@ -19,7 +19,7 @@ var translations$1 = {
 }
 };
 
-var version$1 = "0.1.1";
+var version$1 = "0.1.2";
 
 /**
  * This is an extension for Xcratch.
