@@ -149,7 +149,6 @@ git push origin vX.Y.Z
 
 - [MediaPipe](https://github.com/google-ai-edge/mediapipe)（Apache License 2.0）の `@mediapipe/tasks-vision` と、Google が公開している物の検出モデル（EfficientDet-Lite0）を使っています。WASM とモデルは `dist/` に同梱して再配布しています。
 - MediaPipe は Google LLC の商標です。この拡張機能は Google が作ったものではありません。
-- もとになった拡張機能は、手・顔・体・物をまとめて調べる「[AIカメラ](https://asondemita.github.io/xcx-mediapipe/)」です。
 
 ## ホームページ
 
