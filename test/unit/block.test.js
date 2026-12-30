@@ -309,8 +309,16 @@ describe("blockClass", () => {
                 expect(translations[locale][`aiObject.${opcode}`]).not.toMatch(/\[/);
             });
         });
-        expect(translations.ja["aiObject.startDetection"]).toBe("物の検出を始める");
-        expect(translations.ja["aiObject.stopDetection"]).toBe("物の検出を止める");
+        expect(translations.ja["aiObject.startDetection"]).toBe("物をみつけはじめる");
+        expect(translations.ja["aiObject.stopDetection"]).toBe("物をみつけるのをやめる");
+        expect(translations["ja-Hira"]["aiObject.startDetection"]).toBe("ものを みつけはじめる");
+        expect(translations["ja-Hira"]["aiObject.stopDetection"]).toBe("ものを みつけるのをやめる");
+        // the default texts are the Japanese ones, and no block says "検出"
+        info.blocks.filter(entry => typeof entry === "object").forEach(entry => {
+            expect(entry.text).toBe(translations.ja[`aiObject.${entry.opcode}`]);
+            expect(entry.text).not.toMatch(/検出/);
+            expect(translations["ja-Hira"][`aiObject.${entry.opcode}`]).not.toMatch(/けんしゅつ/);
+        });
     });
 
     test("the block texts do not repeat the name of the extension", () => {
@@ -330,15 +338,44 @@ describe("blockClass", () => {
         expect(translations.en["aiObject.whenObjectFound"]).toBe("when [OBJECT] is found");
     });
 
-    test("object menu lists the 80 kinds with dog and cat first", () => {
+    test("object menu lists the 80 kinds with person first, and person is the default", () => {
         const block = new blockClass(makeRuntime());
         const items = block.getObjectMenu();
         expect(items.length).toBe(80);
         expect(new Set(items.map(item => item.value)).size).toBe(80);
-        expect(items[0]).toEqual({ text: "犬", value: "dog" });
-        expect(items[1]).toEqual({ text: "猫", value: "cat" });
-        expect(items[2]).toEqual({ text: "人", value: "person" });
+        expect(items[0]).toEqual({ text: "人", value: "person" });
+        expect(items[1]).toEqual({ text: "犬", value: "dog" });
+        expect(items[2]).toEqual({ text: "猫", value: "cat" });
+        expect(items[3]).toEqual({ text: "鳥", value: "bird" });
         expect(items[79]).toEqual({ text: "ベンチ", value: "bench" });
+        const info = block.getInfo();
+        ["whenObjectFound", "isObjectFound", "objectValue"].forEach(opcode => {
+            const item = info.blocks.find(entry => entry.opcode === opcode);
+            expect(item.arguments.OBJECT.defaultValue).toBe("person");
+        });
+    });
+
+    test("loanwords stay in katakana in the hiragana menu, and the kite is not an octopus", () => {
+        const hira = value => OBJECT_LABELS.find(label => label.value === value).hira;
+        const ja = value => OBJECT_LABELS.find(label => label.value === value).ja;
+        expect(hira("cup")).toBe("コップ");
+        expect(hira("cell phone")).toBe("スマートフォン");
+        expect(hira("parking meter")).toBe("パーキングメーター");
+        // mixed words: only the loanword part
+        expect(hira("toothbrush")).toBe("はブラシ");
+        expect(hira("microwave")).toBe("でんしレンジ");
+        expect(hira("baseball bat")).toBe("やきゅうのバット");
+        expect(hira("skis")).toBe("スキーいた");
+        // Japanese words stay in hiragana
+        expect(hira("dog")).toBe("いぬ");
+        expect(hira("clock")).toBe("とけい");
+        expect(hira("elephant")).toBe("ぞう");
+        expect(hira("zebra")).toBe("しまうま");
+        expect(hira("teddy bear")).toBe("ぬいぐるみのくま");
+        expect(ja("kite")).toBe("たこ（空にあげる）");
+        expect(hira("kite")).toBe("たこ（そらにあげる）");
+        // no kanji in the hiragana names
+        OBJECT_LABELS.forEach(label => expect(label.hira).not.toMatch(/[\u4e00-\u9fff]/));
     });
 
     test("the value menu offers x, y, width and height", () => {
@@ -491,7 +528,7 @@ describe("blockClass", () => {
     });
 
     // A renderer and a document that record what the overlay draws.
-    const withOverlay = (run, mirror = true) => {
+    const withOverlay = (run, mirror = true, prepare = () => {}) => {
         const calls = [];
         const ctx = new Proxy({}, {
             get: (target, name) => {
@@ -508,6 +545,7 @@ describe("blockClass", () => {
             updateBitmapSkin: jest.fn()
         };
         runtime.requestRedraw = jest.fn();
+        prepare(runtime);
         const original = global.document;
         global.document = { createElement: () => ({ getContext: () => ctx }) };
         try {
@@ -529,7 +567,8 @@ describe("blockClass", () => {
             { text: "隠す", value: "hide" },
             { text: "表示する", value: "show" }
         ]);
-        expect(translations.ja["aiObject.setLandmarksVisible"]).toBe("検出したわくを [MODE]");
+        expect(translations.ja["aiObject.setLandmarksVisible"]).toBe("みつけたわくを [MODE]");
+        expect(translations["ja-Hira"]["aiObject.setLandmarksVisible"]).toBe("みつけたわくを [MODE]");
         expect(translations["ja-Hira"]["aiObject.setLandmarksVisible"]).toMatch(/わく/);
         LOCALES.forEach(locale => {
             expect(translations[locale]["aiObject.setLandmarksVisible"]).not.toMatch(/点|てん|point/);
@@ -601,6 +640,78 @@ describe("blockClass", () => {
             // the boxes come back with the next detection
             expect(block._landmarksVisible).toBe(true);
         });
+    });
+
+    test("the red stop button stops the detection and leaves the video as it is", async () => {
+        withOverlay((block, calls, runtime) => {
+            expect(runtime.on).toHaveBeenCalledTimes(1);
+            const [event, stopAll] = runtime.on.mock.calls[0];
+            expect(event).toBe("PROJECT_STOP_ALL");
+            block._enabled = true;
+            block._task = { detectForVideo: jest.fn() };
+            block._setResult(objectResult([
+                { name: "person", score: 0.8, box: [80, 60, 160, 120] }
+            ]), frame);
+            block._drawOverlay();
+            calls.length = 0;
+            stopAll();
+            expect(block._enabled).toBe(false);
+            expect(block.isObjectFound({ OBJECT: "person" })).toBe(false);
+            // the boxes are cleared
+            expect(calls.map(call => call[0])).toEqual(["clearRect"]);
+            // the video is not touched and the model is kept
+            expect(runtime.ioDevices.video.disableVideo).not.toHaveBeenCalled();
+            expect(runtime.ioDevices.video.enableVideo).not.toHaveBeenCalled();
+            expect(runtime.ioDevices.video.setPreviewGhost).not.toHaveBeenCalled();
+            expect(runtime.ioDevices.video.mirror).toBe(true);
+            expect(block._task).not.toBeNull();
+            // a frame that arrives after the stop is not analyzed
+            block._detectFrame();
+            expect(block._task.detectForVideo).not.toHaveBeenCalled();
+        }, true, runtime => {
+            runtime.on = jest.fn();
+            runtime.ioDevices.video.provider = { video: { readyState: 4, videoWidth: 640, currentTime: 1 } };
+            runtime.ioDevices.video.disableVideo = jest.fn();
+            runtime.ioDevices.video.enableVideo = jest.fn(() => Promise.resolve());
+            runtime.ioDevices.video.setPreviewGhost = jest.fn();
+        });
+        // a runtime without events (as in the other tests) is not an error
+        expect(() => new blockClass(makeRuntime())).not.toThrow();
+    });
+
+    test("the green flag stops everything first, then the start block starts again", async () => {
+        const runtime = makeRuntime();
+        runtime.on = jest.fn();
+        runtime.ioDevices.video.provider = { video: {} };
+        const block = new blockClass(runtime);
+        const stopAll = runtime.on.mock.calls[0][1];
+        const frames = [];
+        const original = global.requestAnimationFrame;
+        global.requestAnimationFrame = callback => frames.push(callback);
+        try {
+            // stopped while the model is still loading: no loop starts
+            let loaded;
+            block._loadTask = jest.fn(() => new Promise(resolve => {
+                loaded = resolve;
+            }));
+            const first = block.startDetection();
+            stopAll();
+            loaded(null);
+            await first;
+            expect(block._enabled).toBe(false);
+            expect(frames).toHaveLength(0);
+            // green flag: stop all, then the start block
+            stopAll();
+            block._loadTask = jest.fn(() => Promise.resolve(null));
+            await block.startDetection();
+            expect(block._enabled).toBe(true);
+            expect(frames).toHaveLength(1);
+            // started twice: still one loop
+            await block.startDetection();
+            expect(frames).toHaveLength(1);
+        } finally {
+            global.requestAnimationFrame = original;
+        }
     });
 
     test("starting waits for the model and turns the video on when it is off", async () => {

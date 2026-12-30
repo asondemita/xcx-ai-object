@@ -239,6 +239,13 @@ class ExtensionBlocks {
         this._overlayCtx = null;
         this._overlaySkinId = null;
         this._overlayDrawableId = null;
+
+        // The red stop button (and the green flag, which stops everything
+        // first) stops the detection like the stop block does. The video is
+        // left as it is and the loaded model is kept.
+        if (typeof runtime.on === 'function') {
+            runtime.on('PROJECT_STOP_ALL', () => this.stopDetection());
+        }
     }
 
     /**
@@ -288,7 +295,7 @@ class ExtensionBlocks {
                     blockType: BlockType.COMMAND,
                     text: formatMessage({
                         id: 'aiObject.startDetection',
-                        default: '物の検出を始める',
+                        default: '物をみつけはじめる',
                         description: 'start detecting things'
                     })
                 },
@@ -297,7 +304,7 @@ class ExtensionBlocks {
                     blockType: BlockType.COMMAND,
                     text: formatMessage({
                         id: 'aiObject.stopDetection',
-                        default: '物の検出を止める',
+                        default: '物をみつけるのをやめる',
                         description: 'stop detecting things'
                     })
                 },
@@ -306,7 +313,7 @@ class ExtensionBlocks {
                     blockType: BlockType.COMMAND,
                     text: formatMessage({
                         id: 'aiObject.setLandmarksVisible',
-                        default: '検出したわくを [MODE]',
+                        default: 'みつけたわくを [MODE]',
                         description: 'show or hide the boxes around the detected things on the stage'
                     }),
                     arguments: {
@@ -325,7 +332,7 @@ class ExtensionBlocks {
                         description: 'runs when the chosen kind of thing comes into view'
                     }),
                     arguments: {
-                        OBJECT: {type: ArgumentType.STRING, menu: 'objectMenu', defaultValue: 'dog'}
+                        OBJECT: {type: ArgumentType.STRING, menu: 'objectMenu', defaultValue: 'person'}
                     }
                 },
                 {
@@ -337,7 +344,7 @@ class ExtensionBlocks {
                         description: 'whether the chosen kind of thing is in view'
                     }),
                     arguments: {
-                        OBJECT: {type: ArgumentType.STRING, menu: 'objectMenu', defaultValue: 'dog'}
+                        OBJECT: {type: ArgumentType.STRING, menu: 'objectMenu', defaultValue: 'person'}
                     }
                 },
                 {
@@ -349,7 +356,7 @@ class ExtensionBlocks {
                         description: 'stage position or size of the chosen kind of thing'
                     }),
                     arguments: {
-                        OBJECT: {type: ArgumentType.STRING, menu: 'objectMenu', defaultValue: 'dog'},
+                        OBJECT: {type: ArgumentType.STRING, menu: 'objectMenu', defaultValue: 'person'},
                         VALUE: {type: ArgumentType.STRING, menu: 'objectValueMenu', defaultValue: 'x'}
                     }
                 }

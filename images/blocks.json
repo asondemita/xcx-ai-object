@@ -17,49 +17,49 @@
     {
       "opcode": "startDetection",
       "file": "images/blocks/startDetection.png",
-      "alt": "物の検出を始める",
-      "width": 141,
+      "alt": "物をみつけはじめる",
+      "width": 152,
       "height": 49
     },
     {
       "opcode": "stopDetection",
       "file": "images/blocks/stopDetection.png",
-      "alt": "物の検出を止める",
-      "width": 141,
+      "alt": "物をみつけるのをやめる",
+      "width": 173,
       "height": 49
     },
     {
       "opcode": "setLandmarksVisible",
       "file": "images/blocks/setLandmarksVisible.png",
-      "alt": "検出したわくを [隠す]",
+      "alt": "みつけたわくを [隠す]",
       "width": 185,
       "height": 49
     },
     {
       "opcode": "whenObjectFound",
       "file": "images/blocks/whenObjectFound.png",
-      "alt": "[犬] がみつかったとき",
+      "alt": "[人] がみつかったとき",
       "width": 186,
       "height": 54
     },
     {
       "opcode": "isObjectFound",
       "file": "images/blocks/isObjectFound.png",
-      "alt": "[犬] がみつかった",
+      "alt": "[人] がみつかった",
       "width": 183,
       "height": 38
     },
     {
       "opcode": "objectValue",
       "file": "images/blocks/objectValue.png",
-      "alt": "[犬] の [x座標]",
+      "alt": "[人] の [x座標]",
       "width": 179,
       "height": 38
     }
   ],
   "sample": {
     "file": "images/sample.png",
-    "alt": "🏁 が押されたとき / 物の検出を始める / ずっと { もし ＜[人] がみつかった＞ なら { 表示する / x座標を ([人] の [x座標])、y座標を ([人] の [y座標]) にする } でなければ { 隠す } }",
+    "alt": "🏁 が押されたとき / 物をみつけはじめる / ずっと { もし ＜[人] がみつかった＞ なら { 表示する / x座標を ([人] の [x座標])、y座標を ([人] の [y座標]) にする } でなければ { 隠す } }",
     "width": 527,
     "height": 324
   }
