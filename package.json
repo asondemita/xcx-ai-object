@@ -9,6 +9,7 @@
     "bundle-assets": "node ./scripts/bundle-assets.mjs",
     "watch": "rollup -c ./scripts/rollup.config.mjs --watch",
     "test": "jest",
+    "capture-blocks": "node --experimental-websocket ./scripts/capture-blocks.mjs",
     "version": "node ./scripts/version-build.mjs && git add dist"
   },
   "dependencies": {

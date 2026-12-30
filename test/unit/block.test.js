@@ -224,6 +224,9 @@ describe("blockClass", () => {
                 const file = path.join(dir, item.name);
                 // util and extension-support are links into scratch-vm
                 if (item.isSymbolicLink()) return;
+                // a tool for the manual: it opens the Xcratch editor to take pictures
+                // of the blocks, and is not part of what is published
+                if (item.name === "capture-blocks.mjs") return;
                 if (item.isDirectory()) collect(file);
                 else sources.push(file);
             });
