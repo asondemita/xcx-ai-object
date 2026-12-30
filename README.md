@@ -8,15 +8,18 @@ Google の [MediaPipe](https://ai.google.dev/edge/mediapipe/solutions/guide) を
 ## 使い方（Xcratch への入れ方）
 
 1. [Xcratch エディタ](https://xcratch.github.io/editor) を開く
-2. 左下の「拡張機能を追加」ボタンを押す
-3. 「Extension Loader」を選ぶ
-4. 入力欄に、次の URL を貼り付ける
+2. 「新しいプロジェクト」をクリックする
+3. 左下の「拡張機能を追加」ボタンを押す
+4. 「拡張機能を読み込む」を選ぶ
+5. 入力欄に、次の URL を貼り付ける
 
    ```
    https://asondemita.github.io/xcx-ai-object/dist/aiObject.mjs
    ```
 
-5. 「OK」を押すと、「AIカメラ（物）」のブロックが使えるようになります
+   <input type="button" value="URL をコピー" onclick="navigator.clipboard.writeText('https://asondemita.github.io/xcx-ai-object/dist/aiObject.mjs');this.value='コピーしました'">
+
+6. 「OK」を押すと、「AIカメラ（物）」のブロックが使えるようになります
 
 カメラを使うので、ブラウザが「カメラの使用を許可しますか？」と聞いてきたら「許可」を選んでください。
 
@@ -28,18 +31,27 @@ Google の [MediaPipe](https://ai.google.dev/edge/mediapipe/solutions/guide) を
 ## できること（ブロック一覧）
 
 **ビデオ**
-- **ビデオを ( ) にする**（「入」／「切」／「左右反転」。「入」は鏡のようにうつります）
-- **ビデオの透明度を ( ) にする**（0 でくっきり、100 でとうめい）
+
+| ブロック | 説明 |
+|---|---|
+| <img src="images/blocks/videoToggle.png" width="180" alt="ビデオを [入] にする"> | 「入」／「切」／「左右反転」。「入」は鏡のようにうつります |
+| <img src="images/blocks/setVideoTransparency.png" width="211" alt="ビデオの透明度を [50] にする"> | 0 でくっきり、100 でとうめい |
 
 **検出**
-- **物の検出を始める**（はじめて使うときはモデルを取りよせるので、少し時間がかかります。ビデオが「切」のときは自動で「入」になります）
-- **物の検出を止める**
-- **検出したわくを ( )**（「隠す」／「表示する」。検出を始めると、見つけた物を囲む四角いわくと名前が、何もしなくてもステージに重なります。じゃまなときは「隠す」で消せます）
+
+| ブロック | 説明 |
+|---|---|
+| <img src="images/blocks/startDetection.png" width="141" alt="物の検出を始める"> | はじめて使うときはモデルを取りよせるので、少し時間がかかります。ビデオが「切」のときは自動で「入」になります |
+| <img src="images/blocks/stopDetection.png" width="141" alt="物の検出を止める"> |  |
+| <img src="images/blocks/setLandmarksVisible.png" width="185" alt="検出したわくを [隠す]"> | 「隠す」／「表示する」。検出を始めると、見つけた物を囲む四角いわくと名前が、何もしなくてもステージに重なります。じゃまなときは「隠す」で消せます |
 
 **物**（犬・猫など 80 種類）
-- **( ) がみつかったとき**（選んだ物がカメラにうつったときに動きます。物はメニューから選びます）
-- **( ) がみつかった**（選んだ物が今うつっているかどうか。「もし」や「〜まで待つ」に入れて使います。「ではない」と組み合わせると「猫がいない」も調べられます）
-- **( ) の ( )**（選んだ物の x座標・y座標・幅・高さ。座標は、物を囲む四角のまん中の場所です。幅と高さはステージ上の大きさで、ステージいっぱいなら幅 480・高さ 360 になります）
+
+| ブロック | 説明 |
+|---|---|
+| <img src="images/blocks/whenObjectFound.png" width="186" alt="[犬] がみつかったとき"> | 選んだ物がカメラにうつったときに動きます。物はメニューから選びます |
+| <img src="images/blocks/isObjectFound.png" width="183" alt="[犬] がみつかった"> | 選んだ物が今うつっているかどうか。「もし」や「〜まで待つ」に入れて使います。「ではない」と組み合わせると「猫がいない」も調べられます |
+| <img src="images/blocks/objectValue.png" width="179" alt="[犬] の [x座標]"> | 選んだ物の x座標・y座標・幅・高さ。座標は、物を囲む四角のまん中の場所です。幅と高さはステージ上の大きさで、ステージいっぱいなら幅 480・高さ 360 になります |
 
 ### 見分けられる 80 種類
 
@@ -60,16 +72,7 @@ Google の [MediaPipe](https://ai.google.dev/edge/mediapipe/solutions/guide) を
 物の検出を始めて、スプライト（星）を「人」のまん中に動かしつづけます。人が見つからない間は、スプライトを隠します。
 カメラの前にはかならず人がいるので、道具がなくてもためせます。検出したわくは最初から表示されるので、表示するブロックは入れていません。
 
-```
-🏁 が押されたとき
-物の検出を始める
-ずっと
-  もし <[人] がみつかった> なら
-    表示する
-    x座標を ([人] の [x座標])、y座標を ([人] の [y座標]) にする
-  でなければ
-    隠す
-```
+<img src="images/sample.png" width="527" alt="🏁 が押されたとき / 物の検出を始める / ずっと { もし ＜[人] がみつかった＞ なら { 表示する / x座標を ([人] の [x座標])、y座標を ([人] の [y座標]) にする } でなければ { 隠す } }">
 
 - [このサンプルを Xcratch で開く](https://xcratch.github.io/editor/#https://asondemita.github.io/xcx-ai-object/projects/object-tracking.sb3)（拡張機能も一緒に読みこまれます。🏁 を押して、カメラを許可してください）
 - ファイルは [projects/object-tracking.sb3](projects/object-tracking.sb3) です。
@@ -137,10 +140,14 @@ npm run bundle-assets   # WASM をコピーし、モデルがあることを確�
 
 `projects/object-tracking.sb3` は `python3 scripts/make-sample-project.py` で作っています。ブロックの名前を変えたときは作り直してください（サンプルが今のブロックだけを使っているかは、テストで確かめています）。
 
+### ブロックの画像を作り直すとき
+
+`images/` にあるブロックの画像は `npm run capture-blocks` で作っています（Google Chrome が必要です）。ヘッドレスの Chrome で Xcratch のエディタを開き、手元の `dist/` と `projects/` を読みこませて、ブロックを 1 つずつ切り出します。ブロックの名前やサンプルプログラムを変えたときは、`npm run build` のあとに作り直して、README の `<img>` も出力された行に合わせて直してください。
+
 ### バージョンアップと公開
 
 `npm version patch`（または `minor` / `major`）でバージョンを上げると、ビルド・`dist/{バージョン}/` の作成・`dist/versions.json` の更新・コミット・タグ付けが自動で行われます。
-そのあとタグ（`vX.Y.Z`）を push すると、GitHub Actions が `dist/`・`projects/`・`README.md` を GitHub Pages に公開します。
+そのあとタグ（`vX.Y.Z`）を push すると、GitHub Actions が `dist/`・`projects/`・`images/`・`README.md` を GitHub Pages に公開します。
 
 ```sh
 git push origin main
