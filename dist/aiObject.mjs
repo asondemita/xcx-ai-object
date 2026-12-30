@@ -1,6 +1,6 @@
-var iconURL = "data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgMzcyIiB3aWR0aD0iNjAwIiBoZWlnaHQ9IjM3MiI+PHJlY3Qgd2lkdGg9IjYwMCIgaGVpZ2h0PSIzNzIiIGZpbGw9IiMwNWJkZmYiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxNTYgNDIpIHNjYWxlKDMuNikiPjxwYXRoIGQ9Ik0xMCAyMEg3MFY3MEgxMFoiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmY2EyOCIgc3Ryb2tlLXdpZHRoPSI1IiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTcuNSA2SDQwYTMgMyAwIDAgMSAzIDNWMjBINy41WiIgZmlsbD0iI2ZmY2EyOCIvPjxwYXRoIGQ9Ik0yMiAzMkg0NlY1MmE4IDggMCAwIDEtOCA4SDMwYTggOCAwIDAgMS04LThaIiBmaWxsPSIjZmZmZmZmIi8+PHBhdGggZD0iTTQ2IDM3LjVINTBhNi41IDYuNSAwIDAgMSAwIDEzSDQ2IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iNCIvPjwvZz48cGF0aCBkPSJNMjI0IDEwNC42TDIzNyA3Mi42TDI1MCAxMDQuNk0yMjkuNSA5Mi42SDI0NC41TTI2NyA3Mi42VjEwNC42IiBmaWxsPSJub25lIiBzdHJva2U9IiMwMDY5NWMiIHN0cm9rZS13aWR0aD0iNyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PC9zdmc+Cg==";
+var iconURL = "data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgMzcyIiB3aWR0aD0iNjAwIiBoZWlnaHQ9IjM3MiI+PHJlY3Qgd2lkdGg9IjYwMCIgaGVpZ2h0PSIzNzIiIGZpbGw9IiMwNWJkZmYiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxNTYgNDIpIHNjYWxlKDMuNikiPjxwYXRoIGQ9Ik05IDIyVjlIMjJNNTggOUg3MVYyMk03MSA1OFY3MUg1OE0yMiA3MUg5VjU4IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmNhMjgiIHN0cm9rZS13aWR0aD0iNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMC43NSAtNikiPjxwYXRoIGQ9Ik0yMiAzMkg0NlY1MmE4IDggMCAwIDEtOCA4SDMwYTggOCAwIDAgMS04LThaIiBmaWxsPSIjZmZmZmZmIi8+PHBhdGggZD0iTTQ2IDM3LjVINTBhNi41IDYuNSAwIDAgMSAwIDEzSDQ2IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iNCIvPjwvZz48L2c+PHJlY3QgeD0iMjUyIiB5PSI0MiIgd2lkdGg9Ijk2IiBoZWlnaHQ9IjU2IiByeD0iMTIiIGZpbGw9IiNmZmNhMjgiLz48cGF0aCBkPSJNMjc4IDg2TDI5MSA1NEwzMDQgODZNMjgzLjUgNzRIMjk4LjVNMzIxIDU0Vjg2IiBmaWxsPSJub25lIiBzdHJva2U9IiMwMDY5NWMiIHN0cm9rZS13aWR0aD0iNyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PC9zdmc+Cg==";
 
-var insetIconURL = "data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MCA4MCIgd2lkdGg9IjgwIiBoZWlnaHQ9IjgwIj48cGF0aCBkPSJNMTAgMjBINzBWNzBIMTBaIiBmaWxsPSJub25lIiBzdHJva2U9IiNmZjhmMDAiIHN0cm9rZS13aWR0aD0iNSIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik03LjUgNkg0MGEzIDMgMCAwIDEgMyAzVjIwSDcuNVoiIGZpbGw9IiNmZjhmMDAiLz48cGF0aCBkPSJNMjIgMzJINDZWNTJhOCA4IDAgMCAxLTggOEgzMGE4IDggMCAwIDEtOC04WiIgZmlsbD0iIzAwNzk2YiIvPjxwYXRoIGQ9Ik00NiAzNy41SDUwYTYuNSA2LjUgMCAwIDEgMCAxM0g0NiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDA3OTZiIiBzdHJva2Utd2lkdGg9IjQiLz48L3N2Zz4K";
+var insetIconURL = "data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MCA4MCIgd2lkdGg9IjgwIiBoZWlnaHQ9IjgwIj48cGF0aCBkPSJNOSAyMlY5SDIyTTU4IDlINzFWMjJNNzEgNThWNzFINThNMjIgNzFIOVY1OCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmY4ZjAwIiBzdHJva2Utd2lkdGg9IjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDAuNzUgLTYpIj48cGF0aCBkPSJNMjIgMzJINDZWNTJhOCA4IDAgMCAxLTggOEgzMGE4IDggMCAwIDEtOC04WiIgZmlsbD0iIzAwNzk2YiIvPjxwYXRoIGQ9Ik00NiAzNy41SDUwYTYuNSA2LjUgMCAwIDEgMCAxM0g0NiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDA3OTZiIiBzdHJva2Utd2lkdGg9IjQiLz48L2c+PC9zdmc+Cg==";
 
 var en$2 = {
 	"aiObject.entry.name": "AI Camera Object",
@@ -19,7 +19,7 @@ var translations$1 = {
 }
 };
 
-var version$1 = "0.1.6";
+var version$1 = "0.1.7";
 
 /**
  * This is an extension for Xcratch.
@@ -759,6 +759,11 @@ var toStageY = function toStageY(y) {
  * @type {Array.<{value: string, ja: string, hira: string, en: string}>}
  */
 var OBJECT_LABELS = [{
+  value: 'person',
+  ja: '人',
+  hira: 'ひと',
+  en: 'person'
+}, {
   value: 'dog',
   ja: '犬',
   hira: 'いぬ',
@@ -768,11 +773,6 @@ var OBJECT_LABELS = [{
   ja: '猫',
   hira: 'ねこ',
   en: 'cat'
-}, {
-  value: 'person',
-  ja: '人',
-  hira: 'ひと',
-  en: 'person'
 }, {
   value: 'bird',
   ja: '鳥',
@@ -821,17 +821,17 @@ var OBJECT_LABELS = [{
 }, {
   value: 'cup',
   ja: 'コップ',
-  hira: 'こっぷ',
+  hira: 'コップ',
   en: 'cup'
 }, {
   value: 'bottle',
   ja: 'ボトル',
-  hira: 'ぼとる',
+  hira: 'ボトル',
   en: 'bottle'
 }, {
   value: 'wine glass',
   ja: 'ワイングラス',
-  hira: 'わいんぐらす',
+  hira: 'ワイングラス',
   en: 'wine glass'
 }, {
   value: 'bowl',
@@ -841,22 +841,22 @@ var OBJECT_LABELS = [{
 }, {
   value: 'fork',
   ja: 'フォーク',
-  hira: 'ふぉーく',
+  hira: 'フォーク',
   en: 'fork'
 }, {
   value: 'knife',
   ja: 'ナイフ',
-  hira: 'ないふ',
+  hira: 'ナイフ',
   en: 'knife'
 }, {
   value: 'spoon',
   ja: 'スプーン',
-  hira: 'すぷーん',
+  hira: 'スプーン',
   en: 'spoon'
 }, {
   value: 'banana',
   ja: 'バナナ',
-  hira: 'ばなな',
+  hira: 'バナナ',
   en: 'banana'
 }, {
   value: 'apple',
@@ -866,12 +866,12 @@ var OBJECT_LABELS = [{
 }, {
   value: 'orange',
   ja: 'オレンジ',
-  hira: 'おれんじ',
+  hira: 'オレンジ',
   en: 'orange'
 }, {
   value: 'broccoli',
   ja: 'ブロッコリー',
-  hira: 'ぶろっこりー',
+  hira: 'ブロッコリー',
   en: 'broccoli'
 }, {
   value: 'carrot',
@@ -881,27 +881,27 @@ var OBJECT_LABELS = [{
 }, {
   value: 'sandwich',
   ja: 'サンドイッチ',
-  hira: 'さんどいっち',
+  hira: 'サンドイッチ',
   en: 'sandwich'
 }, {
   value: 'hot dog',
   ja: 'ホットドッグ',
-  hira: 'ほっとどっぐ',
+  hira: 'ホットドッグ',
   en: 'hot dog'
 }, {
   value: 'pizza',
   ja: 'ピザ',
-  hira: 'ぴざ',
+  hira: 'ピザ',
   en: 'pizza'
 }, {
   value: 'donut',
   ja: 'ドーナツ',
-  hira: 'どーなつ',
+  hira: 'ドーナツ',
   en: 'donut'
 }, {
   value: 'cake',
   ja: 'ケーキ',
-  hira: 'けーき',
+  hira: 'ケーキ',
   en: 'cake'
 }, {
   value: 'book',
@@ -926,57 +926,57 @@ var OBJECT_LABELS = [{
 }, {
   value: 'toothbrush',
   ja: '歯ブラシ',
-  hira: 'はぶらし',
+  hira: 'はブラシ',
   en: 'toothbrush'
 }, {
   value: 'hair drier',
   ja: 'ドライヤー',
-  hira: 'どらいやー',
+  hira: 'ドライヤー',
   en: 'hair drier'
 }, {
   value: 'cell phone',
   ja: 'スマートフォン',
-  hira: 'すまーとふぉん',
+  hira: 'スマートフォン',
   en: 'cell phone'
 }, {
   value: 'laptop',
   ja: 'ノートパソコン',
-  hira: 'のーとぱそこん',
+  hira: 'ノートパソコン',
   en: 'laptop'
 }, {
   value: 'keyboard',
   ja: 'キーボード',
-  hira: 'きーぼーど',
+  hira: 'キーボード',
   en: 'keyboard'
 }, {
   value: 'mouse',
   ja: 'マウス',
-  hira: 'まうす',
+  hira: 'マウス',
   en: 'mouse'
 }, {
   value: 'remote',
   ja: 'リモコン',
-  hira: 'りもこん',
+  hira: 'リモコン',
   en: 'remote'
 }, {
   value: 'tv',
   ja: 'テレビ',
-  hira: 'てれび',
+  hira: 'テレビ',
   en: 'tv'
 }, {
   value: 'backpack',
   ja: 'リュックサック',
-  hira: 'りゅっくさっく',
+  hira: 'リュックサック',
   en: 'backpack'
 }, {
   value: 'handbag',
   ja: 'ハンドバッグ',
-  hira: 'はんどばっぐ',
+  hira: 'ハンドバッグ',
   en: 'handbag'
 }, {
   value: 'suitcase',
   ja: 'スーツケース',
-  hira: 'すーつけーす',
+  hira: 'スーツケース',
   en: 'suitcase'
 }, {
   value: 'umbrella',
@@ -986,7 +986,7 @@ var OBJECT_LABELS = [{
 }, {
   value: 'tie',
   ja: 'ネクタイ',
-  hira: 'ねくたい',
+  hira: 'ネクタイ',
   en: 'tie'
 }, {
   value: 'chair',
@@ -996,17 +996,17 @@ var OBJECT_LABELS = [{
 }, {
   value: 'couch',
   ja: 'ソファ',
-  hira: 'そふぁ',
+  hira: 'ソファ',
   en: 'couch'
 }, {
   value: 'bed',
   ja: 'ベッド',
-  hira: 'べっど',
+  hira: 'ベッド',
   en: 'bed'
 }, {
   value: 'dining table',
   ja: 'テーブル',
-  hira: 'てーぶる',
+  hira: 'テーブル',
   en: 'dining table'
 }, {
   value: 'potted plant',
@@ -1016,7 +1016,7 @@ var OBJECT_LABELS = [{
 }, {
   value: 'toilet',
   ja: 'トイレ',
-  hira: 'といれ',
+  hira: 'トイレ',
   en: 'toilet'
 }, {
   value: 'sink',
@@ -1031,67 +1031,67 @@ var OBJECT_LABELS = [{
 }, {
   value: 'microwave',
   ja: '電子レンジ',
-  hira: 'でんしれんじ',
+  hira: 'でんしレンジ',
   en: 'microwave'
 }, {
   value: 'oven',
   ja: 'オーブン',
-  hira: 'おーぶん',
+  hira: 'オーブン',
   en: 'oven'
 }, {
   value: 'toaster',
   ja: 'トースター',
-  hira: 'とーすたー',
+  hira: 'トースター',
   en: 'toaster'
 }, {
   value: 'sports ball',
   ja: 'ボール',
-  hira: 'ぼーる',
+  hira: 'ボール',
   en: 'sports ball'
 }, {
   value: 'frisbee',
   ja: 'フリスビー',
-  hira: 'ふりすびー',
+  hira: 'フリスビー',
   en: 'frisbee'
 }, {
   value: 'kite',
-  ja: 'たこ',
-  hira: 'たこ',
+  ja: 'たこ（空にあげる）',
+  hira: 'たこ（そらにあげる）',
   en: 'kite'
 }, {
   value: 'baseball bat',
   ja: '野球のバット',
-  hira: 'やきゅうのばっと',
+  hira: 'やきゅうのバット',
   en: 'baseball bat'
 }, {
   value: 'baseball glove',
   ja: '野球のグローブ',
-  hira: 'やきゅうのぐろーぶ',
+  hira: 'やきゅうのグローブ',
   en: 'baseball glove'
 }, {
   value: 'tennis racket',
   ja: 'テニスラケット',
-  hira: 'てにすらけっと',
+  hira: 'テニスラケット',
   en: 'tennis racket'
 }, {
   value: 'skateboard',
   ja: 'スケートボード',
-  hira: 'すけーとぼーど',
+  hira: 'スケートボード',
   en: 'skateboard'
 }, {
   value: 'surfboard',
   ja: 'サーフボード',
-  hira: 'さーふぼーど',
+  hira: 'サーフボード',
   en: 'surfboard'
 }, {
   value: 'skis',
   ja: 'スキー板',
-  hira: 'すきーいた',
+  hira: 'スキーいた',
   en: 'skis'
 }, {
   value: 'snowboard',
   ja: 'スノーボード',
-  hira: 'すのーぼーど',
+  hira: 'スノーボード',
   en: 'snowboard'
 }, {
   value: 'bicycle',
@@ -1101,7 +1101,7 @@ var OBJECT_LABELS = [{
 }, {
   value: 'motorcycle',
   ja: 'オートバイ',
-  hira: 'おーとばい',
+  hira: 'オートバイ',
   en: 'motorcycle'
 }, {
   value: 'car',
@@ -1111,12 +1111,12 @@ var OBJECT_LABELS = [{
 }, {
   value: 'bus',
   ja: 'バス',
-  hira: 'ばす',
+  hira: 'バス',
   en: 'bus'
 }, {
   value: 'truck',
   ja: 'トラック',
-  hira: 'とらっく',
+  hira: 'トラック',
   en: 'truck'
 }, {
   value: 'train',
@@ -1151,12 +1151,12 @@ var OBJECT_LABELS = [{
 }, {
   value: 'parking meter',
   ja: 'パーキングメーター',
-  hira: 'ぱーきんぐめーたー',
+  hira: 'パーキングメーター',
   en: 'parking meter'
 }, {
   value: 'bench',
   ja: 'ベンチ',
-  hira: 'べんち',
+  hira: 'ベンチ',
   en: 'bench'
 }];
 
@@ -1214,9 +1214,9 @@ var en = {
 	"aiObject.objectValue.y": "y",
 	"aiObject.objectValue.width": "width",
 	"aiObject.objectValue.height": "height",
+	"aiObject.object.person": "person",
 	"aiObject.object.dog": "dog",
 	"aiObject.object.cat": "cat",
-	"aiObject.object.person": "person",
 	"aiObject.object.bird": "bird",
 	"aiObject.object.horse": "horse",
 	"aiObject.object.sheep": "sheep",
@@ -1299,9 +1299,9 @@ var ja = {
 	"aiObject.name": "AIカメラ（物）",
 	"aiObject.videoToggle": "ビデオを [VIDEO_STATE] にする",
 	"aiObject.setVideoTransparency": "ビデオの透明度を [TRANSPARENCY] にする",
-	"aiObject.startDetection": "物の検出を始める",
-	"aiObject.stopDetection": "物の検出を止める",
-	"aiObject.setLandmarksVisible": "検出したわくを [MODE]",
+	"aiObject.startDetection": "物をみつけはじめる",
+	"aiObject.stopDetection": "物をみつけるのをやめる",
+	"aiObject.setLandmarksVisible": "みつけたわくを [MODE]",
 	"aiObject.whenObjectFound": "[OBJECT] がみつかったとき",
 	"aiObject.isObjectFound": "[OBJECT] がみつかった",
 	"aiObject.objectValue": "[OBJECT] の [VALUE]",
@@ -1314,9 +1314,9 @@ var ja = {
 	"aiObject.objectValue.y": "y座標",
 	"aiObject.objectValue.width": "幅",
 	"aiObject.objectValue.height": "高さ",
+	"aiObject.object.person": "人",
 	"aiObject.object.dog": "犬",
 	"aiObject.object.cat": "猫",
-	"aiObject.object.person": "人",
 	"aiObject.object.bird": "鳥",
 	"aiObject.object.horse": "馬",
 	"aiObject.object.sheep": "羊",
@@ -1373,7 +1373,7 @@ var ja = {
 	"aiObject.object.toaster": "トースター",
 	"aiObject.object.sports_ball": "ボール",
 	"aiObject.object.frisbee": "フリスビー",
-	"aiObject.object.kite": "たこ",
+	"aiObject.object.kite": "たこ（空にあげる）",
 	"aiObject.object.baseball_bat": "野球のバット",
 	"aiObject.object.baseball_glove": "野球のグローブ",
 	"aiObject.object.tennis_racket": "テニスラケット",
@@ -1402,8 +1402,8 @@ var translations = {
 	"aiObject.name": "AIカメラ（もの）",
 	"aiObject.videoToggle": "ビデオを [VIDEO_STATE] にする",
 	"aiObject.setVideoTransparency": "ビデオのとうめいどを [TRANSPARENCY] にする",
-	"aiObject.startDetection": "ものをみつけはじめる",
-	"aiObject.stopDetection": "ものをみつけるのをやめる",
+	"aiObject.startDetection": "ものを みつけはじめる",
+	"aiObject.stopDetection": "ものを みつけるのをやめる",
 	"aiObject.setLandmarksVisible": "みつけたわくを [MODE]",
 	"aiObject.whenObjectFound": "[OBJECT] がみつかったとき",
 	"aiObject.isObjectFound": "[OBJECT] がみつかった",
@@ -1417,9 +1417,9 @@ var translations = {
 	"aiObject.objectValue.y": "yざひょう",
 	"aiObject.objectValue.width": "はば",
 	"aiObject.objectValue.height": "たかさ",
+	"aiObject.object.person": "ひと",
 	"aiObject.object.dog": "いぬ",
 	"aiObject.object.cat": "ねこ",
-	"aiObject.object.person": "ひと",
 	"aiObject.object.bird": "とり",
 	"aiObject.object.horse": "うま",
 	"aiObject.object.sheep": "ひつじ",
@@ -1429,80 +1429,80 @@ var translations = {
 	"aiObject.object.zebra": "しまうま",
 	"aiObject.object.giraffe": "きりん",
 	"aiObject.object.teddy_bear": "ぬいぐるみのくま",
-	"aiObject.object.cup": "こっぷ",
-	"aiObject.object.bottle": "ぼとる",
-	"aiObject.object.wine_glass": "わいんぐらす",
+	"aiObject.object.cup": "コップ",
+	"aiObject.object.bottle": "ボトル",
+	"aiObject.object.wine_glass": "ワイングラス",
 	"aiObject.object.bowl": "おわん",
-	"aiObject.object.fork": "ふぉーく",
-	"aiObject.object.knife": "ないふ",
-	"aiObject.object.spoon": "すぷーん",
-	"aiObject.object.banana": "ばなな",
+	"aiObject.object.fork": "フォーク",
+	"aiObject.object.knife": "ナイフ",
+	"aiObject.object.spoon": "スプーン",
+	"aiObject.object.banana": "バナナ",
 	"aiObject.object.apple": "りんご",
-	"aiObject.object.orange": "おれんじ",
-	"aiObject.object.broccoli": "ぶろっこりー",
+	"aiObject.object.orange": "オレンジ",
+	"aiObject.object.broccoli": "ブロッコリー",
 	"aiObject.object.carrot": "にんじん",
-	"aiObject.object.sandwich": "さんどいっち",
-	"aiObject.object.hot_dog": "ほっとどっぐ",
-	"aiObject.object.pizza": "ぴざ",
-	"aiObject.object.donut": "どーなつ",
-	"aiObject.object.cake": "けーき",
+	"aiObject.object.sandwich": "サンドイッチ",
+	"aiObject.object.hot_dog": "ホットドッグ",
+	"aiObject.object.pizza": "ピザ",
+	"aiObject.object.donut": "ドーナツ",
+	"aiObject.object.cake": "ケーキ",
 	"aiObject.object.book": "ほん",
 	"aiObject.object.scissors": "はさみ",
 	"aiObject.object.clock": "とけい",
 	"aiObject.object.vase": "かびん",
-	"aiObject.object.toothbrush": "はぶらし",
-	"aiObject.object.hair_drier": "どらいやー",
-	"aiObject.object.cell_phone": "すまーとふぉん",
-	"aiObject.object.laptop": "のーとぱそこん",
-	"aiObject.object.keyboard": "きーぼーど",
-	"aiObject.object.mouse": "まうす",
-	"aiObject.object.remote": "りもこん",
-	"aiObject.object.tv": "てれび",
-	"aiObject.object.backpack": "りゅっくさっく",
-	"aiObject.object.handbag": "はんどばっぐ",
-	"aiObject.object.suitcase": "すーつけーす",
+	"aiObject.object.toothbrush": "はブラシ",
+	"aiObject.object.hair_drier": "ドライヤー",
+	"aiObject.object.cell_phone": "スマートフォン",
+	"aiObject.object.laptop": "ノートパソコン",
+	"aiObject.object.keyboard": "キーボード",
+	"aiObject.object.mouse": "マウス",
+	"aiObject.object.remote": "リモコン",
+	"aiObject.object.tv": "テレビ",
+	"aiObject.object.backpack": "リュックサック",
+	"aiObject.object.handbag": "ハンドバッグ",
+	"aiObject.object.suitcase": "スーツケース",
 	"aiObject.object.umbrella": "かさ",
-	"aiObject.object.tie": "ねくたい",
+	"aiObject.object.tie": "ネクタイ",
 	"aiObject.object.chair": "いす",
-	"aiObject.object.couch": "そふぁ",
-	"aiObject.object.bed": "べっど",
-	"aiObject.object.dining_table": "てーぶる",
+	"aiObject.object.couch": "ソファ",
+	"aiObject.object.bed": "ベッド",
+	"aiObject.object.dining_table": "テーブル",
 	"aiObject.object.potted_plant": "はちうえ",
-	"aiObject.object.toilet": "といれ",
+	"aiObject.object.toilet": "トイレ",
 	"aiObject.object.sink": "ながしだい",
 	"aiObject.object.refrigerator": "れいぞうこ",
-	"aiObject.object.microwave": "でんしれんじ",
-	"aiObject.object.oven": "おーぶん",
-	"aiObject.object.toaster": "とーすたー",
-	"aiObject.object.sports_ball": "ぼーる",
-	"aiObject.object.frisbee": "ふりすびー",
-	"aiObject.object.kite": "たこ",
-	"aiObject.object.baseball_bat": "やきゅうのばっと",
-	"aiObject.object.baseball_glove": "やきゅうのぐろーぶ",
-	"aiObject.object.tennis_racket": "てにすらけっと",
-	"aiObject.object.skateboard": "すけーとぼーど",
-	"aiObject.object.surfboard": "さーふぼーど",
-	"aiObject.object.skis": "すきーいた",
-	"aiObject.object.snowboard": "すのーぼーど",
+	"aiObject.object.microwave": "でんしレンジ",
+	"aiObject.object.oven": "オーブン",
+	"aiObject.object.toaster": "トースター",
+	"aiObject.object.sports_ball": "ボール",
+	"aiObject.object.frisbee": "フリスビー",
+	"aiObject.object.kite": "たこ（そらにあげる）",
+	"aiObject.object.baseball_bat": "やきゅうのバット",
+	"aiObject.object.baseball_glove": "やきゅうのグローブ",
+	"aiObject.object.tennis_racket": "テニスラケット",
+	"aiObject.object.skateboard": "スケートボード",
+	"aiObject.object.surfboard": "サーフボード",
+	"aiObject.object.skis": "スキーいた",
+	"aiObject.object.snowboard": "スノーボード",
 	"aiObject.object.bicycle": "じてんしゃ",
-	"aiObject.object.motorcycle": "おーとばい",
+	"aiObject.object.motorcycle": "オートバイ",
 	"aiObject.object.car": "くるま",
-	"aiObject.object.bus": "ばす",
-	"aiObject.object.truck": "とらっく",
+	"aiObject.object.bus": "バス",
+	"aiObject.object.truck": "トラック",
 	"aiObject.object.train": "でんしゃ",
 	"aiObject.object.airplane": "ひこうき",
 	"aiObject.object.boat": "ふね",
 	"aiObject.object.traffic_light": "しんごうき",
 	"aiObject.object.stop_sign": "とまれのひょうしき",
 	"aiObject.object.fire_hydrant": "しょうかせん",
-	"aiObject.object.parking_meter": "ぱーきんぐめーたー",
-	"aiObject.object.bench": "べんち"
+	"aiObject.object.parking_meter": "パーキングメーター",
+	"aiObject.object.bench": "ベンチ"
 }
 };
 
-var blockIcon = "data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MCA4MCIgd2lkdGg9IjgwIiBoZWlnaHQ9IjgwIj48cGF0aCBkPSJNMTAgMjBINzBWNzBIMTBaIiBmaWxsPSJub25lIiBzdHJva2U9IiNmZjhmMDAiIHN0cm9rZS13aWR0aD0iNSIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik03LjUgNkg0MGEzIDMgMCAwIDEgMyAzVjIwSDcuNVoiIGZpbGw9IiNmZjhmMDAiLz48cGF0aCBkPSJNMjIgMzJINDZWNTJhOCA4IDAgMCAxLTggOEgzMGE4IDggMCAwIDEtOC04WiIgZmlsbD0iI2ZmZmZmZiIvPjxwYXRoIGQ9Ik00NiAzNy41SDUwYTYuNSA2LjUgMCAwIDEgMCAxM0g0NiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjQiLz48L3N2Zz4K";
+var blockIcon = "data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MCA4MCIgd2lkdGg9IjgwIiBoZWlnaHQ9IjgwIj48cGF0aCBkPSJNOSAyMlY5SDIyTTU4IDlINzFWMjJNNzEgNThWNzFINThNMjIgNzFIOVY1OCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDAuNzUgLTYpIj48cGF0aCBkPSJNMjIgMzJINDZWNTJhOCA4IDAgMCAxLTggOEgzMGE4IDggMCAwIDEtOC04WiIgZmlsbD0iI2ZmZmZmZiIvPjxwYXRoIGQ9Ik00NiAzNy41SDUwYTYuNSA2LjUgMCAwIDEgMCAxM0g0NiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjQiLz48L2c+PC9zdmc+Cg==";
 
-var menuIcon = "data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MCA4MCIgd2lkdGg9IjgwIiBoZWlnaHQ9IjgwIj48cGF0aCBkPSJNMTAgMjBINzBWNzBIMTBaIiBmaWxsPSJub25lIiBzdHJva2U9IiNmZjhmMDAiIHN0cm9rZS13aWR0aD0iNSIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik03LjUgNkg0MGEzIDMgMCAwIDEgMyAzVjIwSDcuNVoiIGZpbGw9IiNmZjhmMDAiLz48cGF0aCBkPSJNMjIgMzJINDZWNTJhOCA4IDAgMCAxLTggOEgzMGE4IDggMCAwIDEtOC04WiIgZmlsbD0iIzAwNzk2YiIvPjxwYXRoIGQ9Ik00NiAzNy41SDUwYTYuNSA2LjUgMCAwIDEgMCAxM0g0NiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDA3OTZiIiBzdHJva2Utd2lkdGg9IjQiLz48L3N2Zz4K";
+var menuIcon = "data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MCA4MCIgd2lkdGg9IjgwIiBoZWlnaHQ9IjgwIj48cGF0aCBkPSJNOSAyMlY5SDIyTTU4IDlINzFWMjJNNzEgNThWNzFINThNMjIgNzFIOVY1OCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmY4ZjAwIiBzdHJva2Utd2lkdGg9IjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDAuNzUgLTYpIj48cGF0aCBkPSJNMjIgMzJINDZWNTJhOCA4IDAgMCAxLTggOEgzMGE4IDggMCAwIDEtOC04WiIgZmlsbD0iIzAwNzk2YiIvPjxwYXRoIGQ9Ik00NiAzNy41SDUwYTYuNSA2LjUgMCAwIDEgMCAxM0g0NiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDA3OTZiIiBzdHJva2Utd2lkdGg9IjQiLz48L2c+PC9zdmc+Cg==";
 
 /**
  * Formatter which is used for translation.
@@ -1637,6 +1637,7 @@ var ExtensionBlocks = /*#__PURE__*/function () {
    * @param {Runtime} runtime - the Scratch 3.0 runtime.
    */
   function ExtensionBlocks(runtime) {
+    var _this = this;
     _classCallCheck(this, ExtensionBlocks);
     /**
      * The Scratch 3.0 runtime.
@@ -1672,6 +1673,15 @@ var ExtensionBlocks = /*#__PURE__*/function () {
     this._overlayCtx = null;
     this._overlaySkinId = null;
     this._overlayDrawableId = null;
+
+    // The red stop button (and the green flag, which stops everything
+    // first) stops the detection like the stop block does. The video is
+    // left as it is and the loaded model is kept.
+    if (typeof runtime.on === 'function') {
+      runtime.on('PROJECT_STOP_ALL', function () {
+        return _this.stopDetection();
+      });
+    }
   }
 
   /**
@@ -1722,7 +1732,7 @@ var ExtensionBlocks = /*#__PURE__*/function () {
           blockType: BlockType.COMMAND,
           text: formatMessage({
             id: 'aiObject.startDetection',
-            default: '物の検出を始める',
+            default: '物をみつけはじめる',
             description: 'start detecting things'
           })
         }, {
@@ -1730,7 +1740,7 @@ var ExtensionBlocks = /*#__PURE__*/function () {
           blockType: BlockType.COMMAND,
           text: formatMessage({
             id: 'aiObject.stopDetection',
-            default: '物の検出を止める',
+            default: '物をみつけるのをやめる',
             description: 'stop detecting things'
           })
         }, {
@@ -1738,7 +1748,7 @@ var ExtensionBlocks = /*#__PURE__*/function () {
           blockType: BlockType.COMMAND,
           text: formatMessage({
             id: 'aiObject.setLandmarksVisible',
-            default: '検出したわくを [MODE]',
+            default: 'みつけたわくを [MODE]',
             description: 'show or hide the boxes around the detected things on the stage'
           }),
           arguments: {
@@ -1762,7 +1772,7 @@ var ExtensionBlocks = /*#__PURE__*/function () {
             OBJECT: {
               type: ArgumentType.STRING,
               menu: 'objectMenu',
-              defaultValue: 'dog'
+              defaultValue: 'person'
             }
           }
         }, {
@@ -1777,7 +1787,7 @@ var ExtensionBlocks = /*#__PURE__*/function () {
             OBJECT: {
               type: ArgumentType.STRING,
               menu: 'objectMenu',
-              defaultValue: 'dog'
+              defaultValue: 'person'
             }
           }
         }, {
@@ -1792,7 +1802,7 @@ var ExtensionBlocks = /*#__PURE__*/function () {
             OBJECT: {
               type: ArgumentType.STRING,
               menu: 'objectMenu',
-              defaultValue: 'dog'
+              defaultValue: 'person'
             },
             VALUE: {
               type: ArgumentType.STRING,
@@ -1985,10 +1995,10 @@ var ExtensionBlocks = /*#__PURE__*/function () {
   }, {
     key: "_loadFileset",
     value: function _loadFileset() {
-      var _this = this;
+      var _this2 = this;
       if (!this._filesetPromise) {
         this._filesetPromise = rh.forVisionTasks(wasmBaseURL(extensionURL)).catch(function (error) {
-          _this._filesetPromise = null;
+          _this2._filesetPromise = null;
           throw error;
         });
       }
@@ -2022,19 +2032,19 @@ var ExtensionBlocks = /*#__PURE__*/function () {
   }, {
     key: "_loadTask",
     value: function _loadTask() {
-      var _this2 = this;
+      var _this3 = this;
       if (this._task) return Promise.resolve(this._task);
       if (!this._taskPromise) {
         this._taskPromise = this._loadFileset().then(function (fileset) {
-          return _this2._createTask(fileset, 'GPU').catch(function () {
-            return _this2._createTask(fileset, 'CPU');
+          return _this3._createTask(fileset, 'GPU').catch(function () {
+            return _this3._createTask(fileset, 'CPU');
           });
         }).then(function (task) {
-          _this2._task = task;
+          _this3._task = task;
           return task;
         }).catch(function (error) {
           // Forget the failure so the block can be tried again.
-          _this2._taskPromise = null;
+          _this3._taskPromise = null;
           // eslint-disable-next-line no-console
           console.error('AI Camera Object: failed to load the object detector', error);
           return null;
@@ -2051,12 +2061,12 @@ var ExtensionBlocks = /*#__PURE__*/function () {
   }, {
     key: "startDetection",
     value: function startDetection() {
-      var _this3 = this;
+      var _this4 = this;
       this._enabled = true;
       // Detection needs the camera, so turn it on when it is off.
       var video = this._videoElement() ? Promise.resolve() : this._enableVideo(!this._isMirrored());
       return Promise.all([video, this._loadTask()]).then(function () {
-        _this3._scheduleLoop();
+        _this4._scheduleLoop();
       });
     }
   }, {
@@ -2079,14 +2089,14 @@ var ExtensionBlocks = /*#__PURE__*/function () {
   }, {
     key: "_scheduleLoop",
     value: function _scheduleLoop() {
-      var _this4 = this;
+      var _this5 = this;
       if (this._loopScheduled || !this._enabled) return;
       if (typeof requestAnimationFrame !== 'function') return;
       this._loopScheduled = true;
       requestAnimationFrame(function () {
-        _this4._loopScheduled = false;
-        _this4._detectFrame();
-        _this4._scheduleLoop();
+        _this5._loopScheduled = false;
+        _this5._detectFrame();
+        _this5._scheduleLoop();
       });
     }
 
@@ -2240,7 +2250,7 @@ var ExtensionBlocks = /*#__PURE__*/function () {
   }, {
     key: "_drawOverlay",
     value: function _drawOverlay() {
-      var _this5 = this;
+      var _this6 = this;
       var visible = this._landmarksVisible && this._detections.length > 0;
       // Nothing to draw and nothing to clear: do not create the overlay yet.
       if (!visible && this._overlaySkinId === null) return;
@@ -2250,7 +2260,7 @@ var ExtensionBlocks = /*#__PURE__*/function () {
       ctx.clearRect(0, 0, this._overlayCanvas.width, this._overlayCanvas.height);
       if (visible) {
         this._detections.forEach(function (object) {
-          _this5._drawBox(ctx, object, mirror);
+          _this6._drawBox(ctx, object, mirror);
         });
       }
       this.runtime.renderer.updateBitmapSkin(this._overlaySkinId, this._overlayCanvas, OVERLAY_SCALE);
