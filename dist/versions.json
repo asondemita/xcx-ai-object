@@ -2,6 +2,11 @@
   "extensionId": "aiObject",
   "versions": [
     {
+      "version": "0.1.7",
+      "buildDate": "2026-12-30T05:28:04.004Z",
+      "module": "0.1.7/aiObject.mjs"
+    },
+    {
       "version": "0.1.6",
       "buildDate": "2026-12-30T03:02:23.687Z",
       "module": "0.1.6/aiObject.mjs"
@@ -37,5 +42,5 @@
       "module": "0.1.0/aiObject.mjs"
     }
   ],
-  "latest": "0.1.6"
+  "latest": "0.1.7"
 }

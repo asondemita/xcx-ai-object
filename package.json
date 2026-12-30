@@ -1,6 +1,6 @@
 {
   "name": "xcx-ai-object",
-  "version": "0.1.6",
+  "version": "0.1.7",
   "description": "AI Camera Object: object detection extension for Xcratch",
   "extensionId": "aiObject",
   "scripts": {
