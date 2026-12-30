@@ -44,7 +44,10 @@ jobs:
           cp -r ./repo/dist ./publish/dist
           cp -r ./repo/projects ./publish/projects
           cp -r ./repo/images ./publish/images
+          mkdir -p ./publish/src/gui/lib/libraries/extensions/entry
+          cp ./repo/src/gui/lib/libraries/extensions/entry/entry-icon.svg ./publish/src/gui/lib/libraries/extensions/entry/entry-icon.svg
           cp -r ./repo/README.md ./publish/README.md
+          cp ./repo/_config.yml ./publish/_config.yml
       - name: publish to GitHub Pages
         uses: peaceiris/actions-gh-pages@v4
         with:

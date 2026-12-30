@@ -283,10 +283,13 @@ const main = async () => {
         manifest.sample = {file: 'images/sample.png', alt: scripts[0], ...sampleSize};
 
         fs.writeFileSync(path.join(imagesDir, 'blocks.json'), `${JSON.stringify(manifest, null, 2)}\n`);
-        const tag = item => `<img src="${item.file}" width="${item.width}" alt="${item.alt}">`;
+        // In a table the page would shrink a picture to make room for the text beside it:
+        // max-width keeps the blocks at one size. The sample stands alone and may shrink.
+        const tag = (item, keepSize) => `<img src="${item.file}" width="${item.width}"` +
+            `${keepSize ? ' style="max-width:none"' : ''} alt="${item.alt}">`;
         console.log(`Editor language: ${language}`);
         console.log(`Served from local files: ${served.join(', ')}`);
-        manifest.blocks.forEach(item => console.log(tag(item)));
+        manifest.blocks.forEach(item => console.log(tag(item, true)));
         console.log(tag(manifest.sample));
     } finally {
         cdp.close();

@@ -1,0 +1,6 @@
+# The picture shown when the page is shared (og:image)
+defaults:
+  - scope:
+      path: ""
+    values:
+      image: /images/ogp.png
