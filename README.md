@@ -1,5 +1,7 @@
 # AIカメラ（物）
 
+<img src="src/gui/lib/libraries/extensions/entry/entry-icon.svg" width="300" alt="AIカメラ（物） のアイコン">
+
 カメラにうつった犬・猫・コップなどの **物** を見つけられる [Xcratch](https://xcratch.github.io/) の拡張機能です。
 Google の [MediaPipe](https://ai.google.dev/edge/mediapipe/solutions/guide) を使って、80 種類の物がうつったことに気づいたり、その場所や大きさをステージの座標で調べたりできます。
 
@@ -34,24 +36,24 @@ Google の [MediaPipe](https://ai.google.dev/edge/mediapipe/solutions/guide) を
 
 | ブロック | 説明 |
 |---|---|
-| <img src="images/blocks/videoToggle.png" width="180" alt="ビデオを [入] にする"> | 「入」／「切」／「左右反転」。「入」は鏡のようにうつります |
-| <img src="images/blocks/setVideoTransparency.png" width="211" alt="ビデオの透明度を [50] にする"> | 0 でくっきり、100 でとうめい |
+| <img src="images/blocks/videoToggle.png" width="180" style="max-width:none" alt="ビデオを [入] にする"> | 「入」／「切」／「左右反転」。「入」は鏡のようにうつります |
+| <img src="images/blocks/setVideoTransparency.png" width="211" style="max-width:none" alt="ビデオの透明度を [50] にする"> | 0 でくっきり、100 でとうめい |
 
 **検出**
 
 | ブロック | 説明 |
 |---|---|
-| <img src="images/blocks/startDetection.png" width="141" alt="物の検出を始める"> | はじめて使うときはモデルを取りよせるので、少し時間がかかります。ビデオが「切」のときは自動で「入」になります |
-| <img src="images/blocks/stopDetection.png" width="141" alt="物の検出を止める"> |  |
-| <img src="images/blocks/setLandmarksVisible.png" width="185" alt="検出したわくを [隠す]"> | 「隠す」／「表示する」。検出を始めると、見つけた物を囲む四角いわくと名前が、何もしなくてもステージに重なります。じゃまなときは「隠す」で消せます |
+| <img src="images/blocks/startDetection.png" width="141" style="max-width:none" alt="物の検出を始める"> | はじめて使うときはモデルを取りよせるので、少し時間がかかります。ビデオが「切」のときは自動で「入」になります |
+| <img src="images/blocks/stopDetection.png" width="141" style="max-width:none" alt="物の検出を止める"> |  |
+| <img src="images/blocks/setLandmarksVisible.png" width="185" style="max-width:none" alt="検出したわくを [隠す]"> | 「隠す」／「表示する」。検出を始めると、見つけた物を囲む四角いわくと名前が、何もしなくてもステージに重なります。じゃまなときは「隠す」で消せます |
 
 **物**（犬・猫など 80 種類）
 
 | ブロック | 説明 |
 |---|---|
-| <img src="images/blocks/whenObjectFound.png" width="186" alt="[犬] がみつかったとき"> | 選んだ物がカメラにうつったときに動きます。物はメニューから選びます |
-| <img src="images/blocks/isObjectFound.png" width="183" alt="[犬] がみつかった"> | 選んだ物が今うつっているかどうか。「もし」や「〜まで待つ」に入れて使います。「ではない」と組み合わせると「猫がいない」も調べられます |
-| <img src="images/blocks/objectValue.png" width="179" alt="[犬] の [x座標]"> | 選んだ物の x座標・y座標・幅・高さ。座標は、物を囲む四角のまん中の場所です。幅と高さはステージ上の大きさで、ステージいっぱいなら幅 480・高さ 360 になります |
+| <img src="images/blocks/whenObjectFound.png" width="186" style="max-width:none" alt="[犬] がみつかったとき"> | 選んだ物がカメラにうつったときに動きます。物はメニューから選びます |
+| <img src="images/blocks/isObjectFound.png" width="183" style="max-width:none" alt="[犬] がみつかった"> | 選んだ物が今うつっているかどうか。「もし」や「〜まで待つ」に入れて使います。「ではない」と組み合わせると「猫がいない」も調べられます |
+| <img src="images/blocks/objectValue.png" width="179" style="max-width:none" alt="[犬] の [x座標]"> | 選んだ物の x座標・y座標・幅・高さ。座標は、物を囲む四角のまん中の場所です。幅と高さはステージ上の大きさで、ステージいっぱいなら幅 480・高さ 360 になります |
 
 ### 見分けられる 80 種類
 
@@ -144,10 +146,12 @@ npm run bundle-assets   # WASM をコピーし、モデルがあることを確�
 
 `images/` にあるブロックの画像は `npm run capture-blocks` で作っています（Google Chrome が必要です）。ヘッドレスの Chrome で Xcratch のエディタを開き、手元の `dist/` と `projects/` を読みこませて、ブロックを 1 つずつ切り出します。ブロックの名前やサンプルプログラムを変えたときは、`npm run build` のあとに作り直して、README の `<img>` も出力された行に合わせて直してください。
 
+`images/ogp.png` は、ページを共有したときに出る画像（og:image）です。拡張機能のアイコン（`entry-icon.svg`）を 1200×744 の PNG にしたもので、`_config.yml` で指定しています。アイコンを変えたときは、この PNG も作り直してください。
+
 ### バージョンアップと公開
 
 `npm version patch`（または `minor` / `major`）でバージョンを上げると、ビルド・`dist/{バージョン}/` の作成・`dist/versions.json` の更新・コミット・タグ付けが自動で行われます。
-そのあとタグ（`vX.Y.Z`）を push すると、GitHub Actions が `dist/`・`projects/`・`images/`・`README.md` を GitHub Pages に公開します。
+そのあとタグ（`vX.Y.Z`）を push すると、GitHub Actions が `dist/`・`projects/`・`images/`・`README.md`・拡張機能のアイコン（`entry-icon.svg`）を GitHub Pages に公開します。
 
 ```sh
 git push origin main
